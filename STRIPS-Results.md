@@ -30,7 +30,7 @@ Figures show the average performance of AMLSI and LSONIO obtained on the 13 doma
 Finally, we observe that the plans generated with the learned action models are generally a little longer than plans generated with the IPC action models, even with optimal accuracy (ipc < 20). When the accuracy is not optimal, we notice that the IPC score is close to the ratio between the ipc score with optimal accuracy and the rate of solved problems, this implies that even when the accuracy is not optimal the plans are not much longer than the original plans.
 
 
-![](https://gricad-gitlab.univ-grenoble-alpes.fr/grandmax/thesis/-/blob/master/pics/out/strips/convergent/Accuracy_NegElevator.pdf)
+![coucou](https://gricad-gitlab.univ-grenoble-alpes.fr/grandmax/thesis/-/blob/master/pics/out/strips/convergent/Accuracy_NegElevator.pdf)
 
 # References
 
