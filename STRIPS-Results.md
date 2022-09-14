@@ -1,0 +1,1 @@
+Our experiments are based on 13 STRIPS-Compliant IPC benchmarks: Blocksworld, Gripper, Hanoi, N-Puzzle, Peg Solitaire, Parking, Zenotravel, Sokoban, Visit All, Elevator, Spanner, Logistics and Floortile.
